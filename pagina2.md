@@ -20,4 +20,4 @@ disseny, etc.
 
 - A l’acabar de testejar el prototip en la placa protoboard, passem al
 disseny de la placa PCB a partir dels esquemàtics [Figura 29].
-![](https://github.com/mrpss1234/proba/blob/master/Captura3.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/Captura4.PNG)
