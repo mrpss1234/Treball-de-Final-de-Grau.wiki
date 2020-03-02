@@ -15,3 +15,5 @@ components, i localitzar-los i testejar-los en l’espai. Això resulta de
 gran utilitat a l'hora de conèixer les necessitats que podrien sorgir
 quant a espai, connexions respecte amb altres elements, errors de
 disseny, etc.
+
+![](https://github.com/mrpss1234/proba/blob/master/Captura3.PNG)
