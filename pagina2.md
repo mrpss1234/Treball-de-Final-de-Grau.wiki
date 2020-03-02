@@ -44,3 +44,13 @@ pla de massa, és 0.5 mm per facilitar posteriorment la
 soldadura.
 - Les vies entre capes seran de un diàmetre entre 0.25 – 0.5
 mm amb drills entre 0.20 – 0.40 mm.
+
+Una altra característica important que s’ha incorporat a la placa, és que
+les connexions entre la FPGA i els diferents elements digitals és comunicaran
+mitjançant pin headers i cables, ja que la FPGA només disposa de 20
+connexions d’entrada/sortida i si és vol aprofitar al màxim la placa
+d’entrenament per a realització de pràctiques, aquesta idea esdevé la millor
+solució.
+L’alimentació dant de placa com de la FPGA es realitzarà mitjançant un
+transformador de corrent, aquest corrent passarà per un convertidor continuacontinua que reduirà el voltatge fins a 5V, i així alimenta tots els diferents
+elements digitals
