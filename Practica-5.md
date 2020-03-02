@@ -7,9 +7,7 @@ mitjançant un sol descodificador.
 | FPGA | Fabricants |
 | ------ | ------ |
 | Icezum Alhambra | Mareldem Technologies |
-| Kéfir I | ’Institut Nacional de Tecnologia Industrial
-d’Argentina. |
-
+| Kéfir I | ’Institut Nacional d’Argentina |
 | Nandland Go Board | Crowdfunding |
 | Lattice Breakout Board |  Lattice |
 | Lattice Icestick | Lattice |
