@@ -1,5 +1,4 @@
-# TFG
-treball final de grau
+
 ## Icezum Alhambra
 La placa de desenvolupament Icezum Alhambra [Figura 17], ha estat
 dissenyada amb eines Open Source (FreeCad, KiCad, InkScape i LibreOffice) i
