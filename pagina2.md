@@ -21,3 +21,26 @@ disseny, etc.
 - A l’acabar de testejar el prototip en la placa protoboard, passem al
 disseny de la placa PCB a partir dels esquemàtics [Figura 29].
 ![](https://github.com/mrpss1234/proba/blob/master/Captura4.PNG)
+
+Per al disseny de la PCB es van tenir en consideració els paràmetres de
+disseny que es van aprendre durant el grau:
+- Minimitzar tot el possible la longitud de les pistes i evitar que
+es formin angles de 90º: d'aquesta forma s’evita la caiguda
+de tensió a les pistes, el que implicaria una pitjor transmissió
+de senyal, aquestes han de ser el més curts possibles i en
+cap cas formar 90º, per a la placa s’utilitzaran angles de 45º
+o corbes, en cas que siguin necessàries.
+
+- Les pistes han de tenir una amplada adequada: 0.6 mm per
+a les pistes de senyal i per a les pistes d'energia 0.9 mm.
+Això ajuda en el procés de fabricació de la plaça i a l'hora de
+soldar dels components.
+- Utilitzar plans de terra, les seccions sense pla de terra poden
+causar problemes operatius amb el PMIC (Power
+management integrated circuits), ja que la impedància de la
+terra és massa alta.
+- Distàncies adequades: la distància entre pista i pista o pista i
+pla de massa, és 0.5 mm per facilitar posteriorment la
+soldadura.
+- Les vies entre capes seran de un diàmetre entre 0.25 – 0.5
+mm amb drills entre 0.20 – 0.40 mm.
