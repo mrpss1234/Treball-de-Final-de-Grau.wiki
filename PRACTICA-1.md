@@ -56,3 +56,6 @@ Per a entendre el funcionament del decodificador 7-seg primer de tot em de fer l
 ![](https://github.com/mrpss1234/proba/blob/master/figura%202-min.png)
 
 Com es pot observar a la imatge, cada numero fa que diferents segments del display s'activin, de forma que necessitarem realitzar 7 mapes de Karnaugh per als diferents segments del display que s'han de activar. Els mapes de Karnaugh queden de forma:
+![](https://github.com/mrpss1234/proba/blob/master/figura%203-min.png)
+
+I el esquema de conexions que s'hauria de fer quedaria:
