@@ -59,3 +59,4 @@ Com es pot observar a la imatge, cada numero fa que diferents segments del displ
 ![](https://github.com/mrpss1234/proba/blob/master/figura%203-min.png)
 
 I el esquema de conexions que s'hauria de fer quedaria:
+![](https://github.com/mrpss1234/proba/blob/master/figura%204-min.PNG)
