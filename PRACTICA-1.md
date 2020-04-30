@@ -25,7 +25,7 @@ La sortida O[3..0] es treu pels pins D8, D9, D10 i D11 de la FPGA i llavors es c
 ## Realització de la pràctica:
 Primer de tot, per evitar tenir que realitzar tantes conexions, treballarem amb un bus de 4 bits que contindra el digit que nosaltres em introduit mitjançant la FPGA. Aquest bus de 4 bits s'obte de la llibreria amb el nom de"Agregador Bus" però es pot dissenyar manualment mitjançant codi Verilog. Aquest agregador Bus esta programat de la seguent forma:
 
-![](https://github.com/mrpss1234/proba/blob/master/Captura.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/Captura1.PNG)
 
 ## Selecció del clock:
 En aquesta pràctica ens demana mostrar el digit amb 4 velocitats diferents, es a dir que em de utilitzar 4 clocks diferents i anar variant entre ells. De totes les formes possibles que hi ha per fer això, en aquesta pràctica s'ha optat per seleccionar les diferents velocitats mitjançant un multiplexor de 4 a 1. Per fer-ho, es conecta els 4 clocks a les 4 possibles linies de sortida del multiplexor i es selecciona quina d'aquestes linies es vol treure pel multiplexor mitjançant els dos bits de selecció que s'introdueixen mitjançant la conexio amb la FPGA-UDL amb els pins (D13,D12).
