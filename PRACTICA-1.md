@@ -29,6 +29,13 @@ Primer de tot, per evitar tenir que realitzar tantes conexions, treballarem amb 
 
 ## Selecció del clock:
 En aquesta pràctica ens demana mostrar el digit amb 4 velocitats diferents, es a dir que em de utilitzar 4 clocks diferents i anar variant entre ells. De totes les formes possibles que hi ha per fer això, en aquesta pràctica s'ha optat per seleccionar les diferents velocitats mitjançant un multiplexor de 4 a 1. Per fer-ho, es conecta els 4 clocks a les 4 possibles linies de sortida del multiplexor i es selecciona quina d'aquestes linies es vol treure pel multiplexor mitjançant els dos bits de selecció que s'introdueixen mitjançant la conexio amb la FPGA-UDL amb els pins (D13,D12).
-D'aquesta manera la sortida quedara en funció del nombre binari "selecció".
+D'aquesta manera la sortida quedara en funció del nombre binari "selecció"= (seleccio1, seleccio0).
+
+| seleccio1  | seleccio0 | Sortida | 
+| ----- |---- | ------- |
+| 0 | 0 | CLK1 |
+| 0 | 1 | CLK2 |
+| 1 | 0 | CLK3 |
+|1  | 1 | CLK4 |
 
 
