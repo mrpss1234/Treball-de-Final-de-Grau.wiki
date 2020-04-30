@@ -50,3 +50,9 @@ D'aquesta manera la sortida quedara en funció del nombre binari "selecció"= (s
 
 ![](https://github.com/mrpss1234/proba/blob/master/Captura.PNG)
 
+## Decodificador 7-SEGMENT:
+Per a poder mostrar el nostre digit amb binari per un display necessitem abans un decodificador de 7 segments per a que ens transformi el nostre nombre de 4 bits amb un de 7 per a poder-lo conectar al display.
+Per a entendre el funcionament del decodificador 7-seg primer de tot em de fer la taula de la veritat amb elc nombre que volem que es mostri i les sortides del decodificador que s'han de activar per a que aquestes formin el numero al display. La taula de la veritat queda tal que aixi: 
+![](https://github.com/mrpss1234/proba/blob/master/figura%202-min.png)
+
+Com es pot observar a la imatge, cada numero fa que diferents segments del display s'activin, de forma que necessitarem realitzar 7 mapes de Karnaugh per als diferents segments del display que s'han de activar. Els mapes de Karnaugh queden de forma:
