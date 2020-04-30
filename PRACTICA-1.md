@@ -37,5 +37,5 @@ D'aquesta manera la sortida quedara en funció del nombre binari "selecció"= (s
 | 0 | 1 | CLK2 |
 | 1 | 0 | CLK3 |
 |1  | 1 | CLK4 |
-
+![](https://github.com/mrpss1234/proba/blob/master/Captura.PNG)
 
