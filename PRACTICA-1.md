@@ -6,10 +6,10 @@ Mostrar un únic dígit (4 bits en binari) a través del sistema de 4 displays 7
 ## Introducció del digit:
 Per poder introduir el digit s'ha de fer mitjançant la placa de training FPGA-UDL. Per això utilitzem el DIP Switch B de forma que el digit en binari (x3,x2,x1,x0) quedara en funció del valor que nosaltres assignem als 4 polsadors del DIP Switch B quedant d'aquesta forma (D7,D6,D5,D4).
 
-- D4 <-- 1B  
-- D5 <-- 2B  
-- D6 <-- 3B  
-- D7 <-- 4B  
+- D4 <-- 4B  
+- D5 <-- 3B  
+- D6 <-- 2B  
+- D7 <-- 1B  
 
 ![](https://github.com/mrpss1234/proba/blob/master/entrades.png)
 
