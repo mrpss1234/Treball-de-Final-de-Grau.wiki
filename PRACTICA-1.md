@@ -96,7 +96,9 @@ D'aquesta manera la sortida quedara en funció del nombre binari "selecció"= (s
 
 La part vermella pertany al diagrama de generació de les variables de control Z1,Z0 i el control per seleccionar quin display s'ha d'iluminar.
 La part groga pertany al procés per seleccionar el digit a introduir. El bloc de la imatge esta pensat per poder introduir 4 digits de 4 numeros binaris cada un i poder anar-los seleccionant mitjançant les variables de Z1,Z0.
-Com a l'enunciat ens indica que nomes hem d'introduir un unic digit de 4 bits, nomes estara en funcionament un unic bus de dades, el XO[3,0]
+Com a l'enunciat ens indica que nomes hem d'introduir un unic digit de 4 bits, nomes estara en funcionament un unic bus de dades, el XO[3,0].
+Aquest digit en binari entrara com a I0 en els 4 multiplexors, de forma que a cada multiplexor hi haura un unic digit binari, es a dir, x3-x2-x1-x0 segons el multiplexor que toqui.
+Amb la senyal de selecció Z1,Z0 com a selecció dels multiplexors, aquestos aniran treient els digits que corresponguin segons quin valor de selecció hi ha en aquell moment.
 
 ![](https://github.com/mrpss1234/proba/blob/master/blog12.PNG)
 
