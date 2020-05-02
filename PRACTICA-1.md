@@ -48,6 +48,10 @@ Quan el numero equival al 00 (Z1=0,Z0=0), indicara que volem activar la entrada 
 |1  | 1 | 7S_B |
 
 
+Les conexions a la FPGA queden de la seguent forma:
+![](https://github.com/mrpss1234/proba/blob/master/display.png)
+
+
 
 
 
