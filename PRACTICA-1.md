@@ -100,6 +100,14 @@ La part groga pertany al procés per seleccionar el digit a introduir. El bloc d
 Com a l'enunciat ens indica que nomes hem d'introduir un unic digit de 4 bits, nomes estara en funcionament un unic bus de dades, el XO[3,0].
 Aquest digit en binari entrara com a I0 en els 4 multiplexors, de forma que a cada multiplexor hi haura un unic digit binari, es a dir, x3-x2-x1-x0 segons el multiplexor que toqui.
 Amb la senyal de selecció Z1,Z0 com a selecció dels multiplexors, aquestos aniran treient els digits que corresponguin segons quin valor de selecció hi ha en aquell moment.
+Ja que nomes em introduit un digit, quan selecció valgui un numero diferent de 00, els displays mostraran 0 ja que no hi ha cap altre numero conectat a les altres Ix del multiplexor.
+Per tant, quedara aixi:
+| Z1  | Z0 | Sortida Mux | 
+| ----- |---- | ------- |
+| 0 | 0 | x3,x3,x2,x0 |
+| 0 | 1 | 0,0,0,0 |
+| 1 | 0 | 0,0,0,0|
+|1  | 1 | 0,0,0,0 |
 
 ![](https://github.com/mrpss1234/proba/blob/master/blog12.PNG)
 
