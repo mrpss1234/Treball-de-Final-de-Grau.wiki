@@ -16,8 +16,14 @@ Ara que ja tenim configurada la introducció del digit, falta conectar els pins 
 ![](https://github.com/mrpss1234/proba/blob/master/entrades.png)
 
 ## Conexions per la selecció del clock:
-Per seleccionar la velocitat del rellotge s'utilitza un nombre de 2 bits binaris, que s'utilitzara per a poder multiplexar les velocitats de clock. Aquestos dos bits s'introdueixen mitjançant els push_button D i C, de forma que el nombre de selecció en binari serà (D13,D12).
+Per seleccionar les diferents velocitats del rellotge utilitzarem un nombre de 2 bits, que estara format per els estats en els que estiguin els push_buttons D i C.
+Aquestos dos push_Button podran variar entre el estat 0(ningu l'apreta) i l'estat 1 (l'estan apretant) i formar quatre possibles combinacions, que ens indicaran quina velocitat volem seleccionar.
+Un cop tenim conectat els dos push_Buttons, falte portar aquesta senyal de control als pins que nosaltres em indicat que utilitzarem a la nostra FPGA, en aquest cas els pins D12 , D13 i els conectarem amb els push_button tal i com indica la seguent imatge.
 
+- D12 <-- PUSH_D  
+- D13 <-- PUSH_C
+
+![](https://github.com/mrpss1234/proba/blob/master/clock.png)
 ## Conexions als displays:
 La sortida O[3..0] es treu pels pins D8, D9, D10 i D11 de la FPGA i llavors es connecten a l'entrada del xip 4511
 
