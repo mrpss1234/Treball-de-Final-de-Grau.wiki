@@ -63,6 +63,7 @@ La sortida O[3..0] es treu pels pins D8, D9, D10 i D11 de la FPGA i llavors es c
 - D9 --> B1  
 - D10 --> B2  
 - D11 --> B3  
+![](https://github.com/mrpss1234/proba/blob/master/salidas.png)
 
 ## Realització de la pràctica:
 Primer de tot, per evitar tenir que realitzar tantes conexions, treballarem amb un bus de 4 bits que contindra el digit que nosaltres em introduit mitjançant la FPGA. Aquest bus de 4 bits s'obte de la llibreria amb el nom de"Agregador Bus" però es pot dissenyar manualment mitjançant codi Verilog. Aquest agregador Bus esta programat de la seguent forma:
