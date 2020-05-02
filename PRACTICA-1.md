@@ -4,8 +4,10 @@ Mostrar un únic dígit (4 bits en binari) a través del sistema de 4 displays 7
 
 #  Connexions a la placa de training FPGA-UdL:
 ## Introducció del digit:
-Per poder introduir el digit s'ha de fer mitjançant la placa de training FPGA-UDL. Per això utilitzem el DIP Switch B de forma que el digit en binari (x3,x2,x1,x0) quedara en funció del valor que nosaltres assignem als 4 polsadors del DIP Switch B quedant d'aquesta forma (D7,D6,D5,D4).
+Per poder introduir el digit s'ha de fer mitjançant la placa de training FPGA-UDL. Per això utilitzem el DIP Switch B de forma que el digit en binari (x3,x2,x1,x0) quedara en funció del valor que nosaltres assignem als 4 polsadors del DIP Switch B quedant d'aquesta forma (4B,3B,2B,1B).
+Ara que ja tenim configurada la introducció del digit, falta conectar els pins (4B,3B,2B,1B) amb les entrades que volem utilitzar a la FPGA que en el nostre cas son (D4,D5,D6,D7).
 
+### Les conexions es fan tal i com indica la seguent imatge:
 - D4 <-- 4B  
 - D5 <-- 3B  
 - D6 <-- 2B  
