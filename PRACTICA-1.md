@@ -12,6 +12,7 @@ Per poder introduir el digit s'ha de fer mitjançant la placa de training FPGA-U
 - D7 <-- 4B  
 
 ![](https://github.com/mrpss1234/proba/blob/master/entrades.png)
+
 ## Conexions per la selecció del clock:
 Per seleccionar la velocitat del rellotge s'utilitza un nombre de 2 bits binaris, que s'utilitzara per a poder multiplexar les velocitats de clock. Aquestos dos bits s'introdueixen mitjançant els push_button D i C, de forma que el nombre de selecció en binari serà (D13,D12).
 
