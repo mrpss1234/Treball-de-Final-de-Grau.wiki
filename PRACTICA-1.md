@@ -35,6 +35,17 @@ Per generar el numero de selecció de display, s'utilitzara un flip-flop D, amb 
 ![](https://github.com/mrpss1234/proba/blob/master/flip.PNG)
 
 Aquest flip-flop esta dissenyat perque vagi treient com a sortida la sequencia 00-01-10-11 amb la velocitat del clock introduit.
+Un cop tinguem el numero de selecció (Z1,Z0) de display en binari, s'utilitzaran una serie de portes logiques per activar segons cada estat de la sequencia un display diferent tal i com indica a la seguent imatge:
+![](https://github.com/mrpss1234/proba/blob/master/control.PNG)
+
+Quan el numero equival al 00 (Z1=0,Z0=0), indicara que volem activar la entrada 7S_E del display, per lo tant necessitarem 2 portes NOT per a transformar el 00 a 11 i activar el transistor amb una porta AND.
+
+| Z1  | Z0 | DISPLAY | 
+| ----- |---- | ------- |
+| 0 | 0 | 7S_E |
+| 0 | 1 | 7S_D |
+| 1 | 0 | 7S_C |
+|1  | 1 | 7S_B |
 
 
 
