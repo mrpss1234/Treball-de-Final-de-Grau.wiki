@@ -26,18 +26,15 @@ Un cop tenim conectat els dos push_Buttons, falte portar aquesta senyal de contr
 ![](https://github.com/mrpss1234/proba/blob/master/clock.png)
 
 ## Selecció del display a mostrar:
-Ja que en la pràctica ens demana que anem mostran el digit per els diferents displays, haurem de poder controlar quin idsplay volem que estigui actiu. Per poder fer aixo, la fpga disposa de 4 entrades (7S_B,7S_C,7S_D,7S_E) on cadascuna d'aquestes entrades controla un transistor que activa o desactiva el seu corresponent display.
-Ara nomes ens falta montar el circuit que ens permeti controlar els displays.
-En aquesta pràctica s'ha obtat per utilitzar un flip-flop tipus D per anar generant a cada tic del clock el numero en binari que ens determini quin display estara activat.
-Aquest numero podra variar entre 4 estats, sent els numeros 0-1-2-3 en binari, es a dir, 00-01-10-11.
-Un cop s'ha aconseguit generar el numero de display a activar amb el flip-flop D, nomes fara falta mitjançant portes logiques activar el seu corresponent display quan el numero ho indiqui.
-
 
 Ja que en la pràctica ens demana que anem mostran el digit per els diferents displays, haurem de poder controlar quin idsplay volem que estigui actiu. Per poder fer aixo, la fpga disposa de 4 entrades (7S_B,7S_C,7S_D,7S_E) on cadascuna d'aquestes entrades controla un transistor que activa o desactiva el seu corresponent display.
 Per anar variant entre els 4 displays, en aquesta pràctica s'ha obtat per controlar quin display s'activara mitjançant un nombre de 2 bits que estara generat per un flip-flop D. Aquest nombre podra ser entre 0 i 3, sent 00-01-10-11 en binari.
 Aquest nombre anira cambiant entre els seus posibles valors de forma sequencial amb cada pulsacio del clock i a cada possible valor anira assignat un display que haura d'encendre.
 
 Per generar el numero de selecció de display, s'utilitzara un flip-flop D, amb el clock que nosaltres haguem seleccionat al apartat anterior. El seu esquema es aquet:
+![](https://github.com/mrpss1234/proba/blob/master/flip.PNG)
+
+Aquest flip-flop esta dissenyat perque vagi treient com a sortida la sequencia 00-01-10-11 amb la velocitat del clock introduit.
 
 
 
