@@ -98,7 +98,7 @@ La part vermella pertany al diagrama de generació de les variables de control Z
 La part groga pertany al procés per seleccionar el digit a introduir. El bloc de la imatge esta pensat per poder introduir 4 digits de 4 numeros binaris cada un i poder anar-los seleccionant mitjançant les variables de Z1,Z0.
 Com a l'enunciat ens indica que nomes hem d'introduir un unic digit de 4 bits, nomes estara en funcionament un unic bus de dades, el XO[3,0]
 
-![](https://github.com/mrpss1234/proba/blob/master/blog.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/blog12.PNG)
 
 
 
