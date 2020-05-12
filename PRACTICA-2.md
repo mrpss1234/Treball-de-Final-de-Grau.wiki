@@ -71,6 +71,10 @@ Primer de tot, per evitar tenir que realitzar tantes conexions, treballarem amb 
 
 ![](https://github.com/mrpss1234/proba/blob/master/Captura1.PNG)
 
+### Diagrama conexions introducció 2 digits Icestudio:
+
+![](https://github.com/mrpss1234/proba/blob/master/bloc%20entrades2.PNG)
+
 
 ### Diagrama conexions Icestudio
 
