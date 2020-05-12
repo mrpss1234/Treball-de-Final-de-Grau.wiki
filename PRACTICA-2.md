@@ -17,10 +17,10 @@ Primer Digit
 
 Segon Digit
 
-- D12 <-- 4A  
-- D13 <-- 3A  
-- DD1 <-- 2A  
-- DD0 <-- 1A 
+- D12 <-- 2A  
+- D13 <-- 1A  
+- DD1 <-- 4A  
+- DD0 <-- 3A 
 
 ![](https://github.com/mrpss1234/proba/blob/master/entrades.png)
 
