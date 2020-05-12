@@ -9,20 +9,20 @@ Novament, haurem d'introduir els dos digits mitjançant la placa FPGA-UDL. Aques
 Assignarem el primer digit al DIP Switch B com a l'anterior pràctica i el segon digit al DIP Switch A.
 Les conexions javors quedaran de la seguent forma:
 
-Primer Digit
+Primer Digit (Vermell)
 - D4 <-- 4B  
 - D5 <-- 3B  
 - D6 <-- 2B  
 - D7 <-- 1B 
 
-Segon Digit
+Segon Digit (Groc)
 
 - D12 <-- 2A  
 - D13 <-- 1A  
 - DD1 <-- 4A  
 - DD0 <-- 3A 
 
-![](https://github.com/mrpss1234/proba/blob/master/entrades.png)
+![](https://github.com/mrpss1234/proba/blob/master/entrades2.png)
 
 
 
