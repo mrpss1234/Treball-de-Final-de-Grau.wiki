@@ -61,3 +61,12 @@ Per sort, aquesta conmutació no controlada es po suprimir mitjançant una confi
 En aquesta nova disposició es retarda la transmissió del valor J a la sortida amb un valor de mitj clock i no se'l retroalimenta inmediatament a la entrada, ocasionant que no es produeixi aquest efecte.
 
 ![](https://github.com/mrpss1234/proba/blob/master/comparativa.PNG)
+
+# Realització al IceStudio:
+## Assignació de P i R:
+Introduim mitjançant els Dip Switch els valors P i R
+D0 <-- 1A 
+D1 <-- 1B  
+
+## Esquema del flip-flop
+
