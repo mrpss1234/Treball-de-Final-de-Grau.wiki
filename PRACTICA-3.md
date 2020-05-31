@@ -1,5 +1,6 @@
 
-#Enunciat: L’objectiu d’aquesta pràctica és dissenyar un circuit seqüencial amb entrades i sortides
+# Enunciat:
+ L’objectiu d’aquesta pràctica és dissenyar un circuit seqüencial amb entrades i sortides
 utilitzant flip-flops.
 ESTUDI PREVI
 Es vol dissenyar un circuit seqüencial que controli els caràcters a visualitzar en un display
