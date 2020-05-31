@@ -24,7 +24,7 @@ Aquestos flip-flops generaran 4 possibles valors, que seran 00-01-10-11. Amb aqu
 
 Les taules de la veritat seran:
 
-| P | Q1 | Q0 |  a | b | c | | d | e | f | g |
+| P | Q1 | Q0 |  a | b | c |  d | e | f | g |
 | ----- |---- | ------- |------- |------- |------- |------- |------- |------- |------- |
 | 0 | 0 | 0 | 1| 0 | 0 | 1 | 1 | 1 |0 |
 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |1 |
