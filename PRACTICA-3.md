@@ -26,14 +26,14 @@ Les taules de la veritat seran:
 
 | P | Q1 | Q0 |  a | b | c |  d | e | f | g |
 | ----- |---- | ------- |------- |------- |------- |------- |------- |------- |------- |
-| 0 | 0 | 0 | 1| 0 | 0 | 1 | 1 | 1 |0 |
-| 0 | 0 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |1 |
-| 0 | 1 | 0 |1 | 0 | 1 | 1 | 0 | 1 |1 |
-|0  | 1 | 1 |x | x | x | x | x | x |x |
-| 1 | 0 | 0 |0 | 1 | 1 | 1 | 1 | 1 |0 |
-| 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |0 |
-| 1 | 1 | 0 |0 | 0 | 1 | 1 | 1 | 1 |0 |
-|1  | 1 | 1 |x | x | x | x | x | x |x |
+| 0 | 0 | 0 | 0| 0 | 0 | 0 | 0 | 0 |1 |
+| 0 | 0 | 1 |1| 0 | 0 | 1 | 1 | 1 |0 |
+| 0 | 1 | 0 |1 | 1 | 0 | 0 | 1 | 1 |1 |
+|0  | 1 | 1 |1 | 0 | 1 | 1 | 0 | 1 |1 |
+| 1 | 0 | 0 | 0| 0 | 0 | 0 | 0 | 0 |1 |
+| 1 | 0 | 1 | 0 | 1 | 1 | 1 | 1 | 1 |0 |
+| 1 | 1 | 0 |1 | 1 | 1 | 1 | 1 | 1 |0 |
+|1  | 1 | 1 |0 | 0 | 1 | 1 | 1 | 1 |0 |
 
 Fent Karnaugh i fican les entrades del display 7-segments en funcio de P, Q1, Q0 ens dona:
 - A= (Q0'·P') + (P'·Q1')
@@ -69,4 +69,25 @@ D0 <-- 1A
 D1 <-- 1B  
 
 ## Esquema del flip-flop
+
+![](https://github.com/mrpss1234/proba/blob/master/flip-flop.PNG)
+
+La generació dels 4 estats la formarem mitjançant la unió dels dos flips-flops JK. El primer flip-flop tindra tant la J com la K conectades a un valor de 1 i el segon les tindra conectades al valor de Q0.
+Per controlar que quan s'apreti el boto R el sistema es quedi bloquejat, es controla la senyal del clock conectada mitjançant una porta AND a la senyal R negada, de forma que quan R estigui en estat actiu, el flip-flop deixi de rebre el clock i es quedi bloquejat a la lletra que tenia assignada en aquell moment.
+
+## Assignacio de les sortides (a-b-c-d-e-f-g) als pins del entrenador:
+Mostrem caràcters a través del display 7-segments i estat dels Flip-Flops pels LEDS grocs i verds  
+
+D2 --> A    
+D3 --> B  
+D4 --> C  
+D5 --> D  
+D6 --> E  
+D7 --> F  
+D8 --> G  
+
+D9  --> YELLOW_B  
+D10 --> GREEN_B  
+D11 --> YELLOW_A  
+D12 --> YELLOW_A 
 
