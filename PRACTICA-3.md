@@ -55,3 +55,8 @@ El puls de "timing" ha de ser molt curt perquè un cambi en el valor de Q abans 
 Per sort, aquesta conmutació no controlada es po suprimir mitjançant una configuracio del flip-flop que es denomina "Master-Slave"
 En aquesta nova disposició es retarda la transmissió del valor J a la sortida amb un valor de mitj clock i no se'l retroalimenta inmediatament a la entrada, ocasionant que no es produeixi aquest efecte.
 
+![](https://github.com/mrpss1234/proba/blob/master/clock-jk.PNG)
+
+![](https://github.com/mrpss1234/proba/blob/master/master-slave.PNG)
+
+![](https://github.com/mrpss1234/proba/blob/master/comparativa.PNG)
