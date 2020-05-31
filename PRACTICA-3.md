@@ -15,3 +15,10 @@ control P que governa la seqüencia de caràcters a visualitzar en el display de
 • Quan l’entrada P val 1 apareixerà al display la seqüència de caràcters UdL-UdLUdL-........  
 
 ![](https://github.com/mrpss1234/proba/blob/master/PR32.PNG)
+
+El sistema també disposa d’una entrada R (reset) asíncrona que permet aturar la seqüència en qualsevol instant.
+
+# Realització de la pràctica:
+Aquesta pràctica té moltes maneres de dur-se a terme. En aquest cas la forma de generar les lletres en sequencia E-P-S o U-D-L es fa mitjançant 4 possibles estats, que es generaran de forma sequencial mitjançant dos flip-flops JK.
+Aquestos flip-flops generaran 4 possibles valors, que seran 00-01-10-11. Amb aquestos 4 posssibles estats mitjançant Karnaugh podrem activar els pins indicats per formar a cada estat la lletra que volem mitjançant portes logiques.
+Les taules de la veritat seran:
