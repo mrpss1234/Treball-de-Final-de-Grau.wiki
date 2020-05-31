@@ -43,3 +43,15 @@ Fent Karnaugh i fican les entrades del display 7-segments en funcio de P, Q1, Q0
 - E= (P·Q0') + Q1'
 - F= Q0'+(P'·Q1')
 - G= Q0 + P'
+
+# FLIP-FLOP PROBLEMES DE CARRERA:
+
+Una versió simplificada del flip-flop jk seria la seguent:
+
+Es pot observar com les sortides es retroalimenten a les portes NAND habilitades. Aixo es el que dona pas a la acció de conmutació quan J=K=1.
+Si bé aquesta configuració amb quatre portes NAND funciona en principi, ens donem conte de que sorgeixen problemes amb el temps (timing).
+Per auqesta versió del flip-flop jk, la conmutació s'activaria en qualsevol moment en que arribes un flanc de pujada del clock del sistema, es a dir, quan el clock valgues 1. La velocitat d'activació vindria donada per el retard de propagació al llarg del propi sistema. Per tant, el valor de sortida en qualsevol moment no seria predecible per el estat del clock.
+El puls de "timing" ha de ser molt curt perquè un cambi en el valor de Q abans de que s'acabi provocaria una oscilació en el circuit que es denomina "carrera".
+Per sort, aquesta conmutació no controlada es po suprimir mitjançant una configuracio del flip-flop que es denomina "Master-Slave"
+En aquesta nova disposició es retarda la transmissió del valor J a la sortida amb un valor de mitj clock i no se'l retroalimenta inmediatament a la entrada, ocasionant que no es produeixi aquest efecte.
+
