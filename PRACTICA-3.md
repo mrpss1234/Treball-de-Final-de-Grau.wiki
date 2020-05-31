@@ -34,3 +34,12 @@ Les taules de la veritat seran:
 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |0 |
 | 1 | 1 | 0 |0 | 0 | 1 | 1 | 1 | 1 |0 |
 |1  | 1 | 1 |x | x | x | x | x | x |x |
+
+Fent Karnaugh i fican les entrades del display 7-segments en funcio de P, Q1, Q0 ens dona:
+- A= (Q0'·P') + (P'·Q1')
+- B=(Q1'·Q0) + (P·Q1')
+- C= (Q1·Q0')·P' + (P·Q1')
+- D=QO'+(P·Q1')
+- E= (P·Q0') + Q1'
+- F= Q0'+(P'·Q1')
+- G= Q0 + P'
