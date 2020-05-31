@@ -1,34 +1,11 @@
 
-## Icezum Alhambra
-La placa de desenvolupament Icezum Alhambra [Figura 17], ha estat
-dissenyada amb eines Open Source (FreeCad, KiCad, InkScape i LibreOffice) i
-és compatible amb les eines del projecte Icestorm de Clifford Wolf. La FPGA
-que porta incorporada és la iCE40HX1K-TQ144 del fabricant Lattice
-Característiques principals: 
--  Hardware lliure.
--  Multiplataforma: Mac/ Windows Linux.
--  Placa dissenyada amb una estructura semblant a un Arduino 1
-- Oscil·ladors de 12 MHz
--  Interruptor On / Off.
--  Intensitat màxima de 3A
--  20 entrades/sortides pins a 5V.
--  8 entrades/sortides pins a 3.3V.
--  Connector micro-USB per la programació des de PC.
--  4 pins analògics mitjançant connexió I2C.
+#Enunciat: L’objectiu d’aquesta pràctica és dissenyar un circuit seqüencial amb entrades i sortides
+utilitzant flip-flops.
+ESTUDI PREVI
+Es vol dissenyar un circuit seqüencial que controli els caràcters a visualitzar en un display
+de 7 segments
 
-| C1  | C2 |
-| ----- |---- |
-| CONTENIDO COLUMNA 1 | CONTENIDO COLUMNA 2 |
-| ----- |---- |
-| CONTENIDO COLUMNA 3 | CONTENIDO COLUMNA 4 |
-
-
-
-
-
-
-
-
-
-![Placa Alhambra](https://github.com/mrpss1234/TFG/blob/master/Captura.PNG)
-
+El circuit té un funcionament síncron amb una entrada de rellotge CLK i una entrada de
+control P que governa la seqüencia de caràcters a visualitzar en el display de 7 segments.
+• Quan l’entrada P val 0 es visualitzarà la seqüencia EPS-EPS-EPS-EPS-.......
+• Quan l’entrada P val 1 apareixerà al display la seqüència de caràcters UdL-UdLUdL-........  
