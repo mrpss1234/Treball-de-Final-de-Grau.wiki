@@ -27,15 +27,16 @@ Segon Digit (Groc)
 
 
 ## Selecció del display a mostrar:
+El funcionament d'aquesta part serà el mateix que el realitzat a la pràctica 1, amb la unica diferencia de que en aquesta pràctica tenim un temps de clock fixe de 1000 Hz.
+Al tenir una senyal de clock que fa que variin les senyals de control (Z1,Z0) tant rapidament provocara que es veguin els dos digits als dos displays de forma continua, si la senyal de clock fos inferior, com per exemple 1Hz, el que veuriem a la placa entrenadora es que els dos digits s'anirien mostrant sequencialment i mai es veurien els dos a la vegada. Al tenir un clock elevat provoquem que es doni l'efecte optic i pensem que s'estan mostrant els dos digits a la vegada.
 
-Ja que en la pràctica ens demana que anem mostran el digit per els diferents displays, haurem de poder controlar quin idsplay volem que estigui actiu. Per poder fer aixo, la fpga disposa de 4 entrades (7S_B,7S_C,7S_D,7S_E) on cadascuna d'aquestes entrades controla un transistor que activa o desactiva el seu corresponent display.
-Per anar variant entre els 4 displays, en aquesta pràctica s'ha obtat per controlar quin display s'activara mitjançant un nombre de 2 bits que estara generat per un flip-flop D. Aquest nombre podra ser entre 0 i 3, sent 00-01-10-11 en binari.
-Aquest nombre anira cambiant entre els seus posibles valors de forma sequencial amb cada pulsacio del clock i a cada possible valor anira assignat un display que haura d'encendre.
 
-Per generar el numero de selecció de display, s'utilitzara un flip-flop D, amb el clock que nosaltres haguem seleccionat al apartat anterior. El seu esquema es aquet:
+
+Per generar el numero de selecció de display, s'utilitzara un flip-flop D, amb el clock de 100 Hz
+. El seu esquema es aquet:
 ![](https://github.com/mrpss1234/proba/blob/master/flip.PNG)
 
-Aquest flip-flop esta dissenyat perque vagi treient com a sortida la sequencia 00-01-10-11 amb la velocitat del clock introduit.
+Aquest flip-flop esta dissenyat perque vagi treient com a sortida la sequencia 00-01-10-11 amb la velocitat del clock de 100 Hz.
 Un cop tinguem el numero de selecció (Z1,Z0) de display en binari, s'utilitzaran una serie de portes logiques per activar segons cada estat de la sequencia un display diferent tal i com indica a la seguent imatge:
 ![](https://github.com/mrpss1234/proba/blob/master/control.PNG)
 
