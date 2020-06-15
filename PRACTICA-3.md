@@ -95,4 +95,4 @@ D12 --> YELLOW_A
 
 ## Realització Karnaugh:
 
-![](https://github.com/mrpss1234/proba/blob/master/sortides-flip.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/images/sortides-flip.PNG)
