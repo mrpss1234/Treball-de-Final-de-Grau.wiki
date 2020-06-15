@@ -22,7 +22,7 @@ Segon Digit (Groc)
 - DD1 <-- 4A  
 - DD0 <-- 3A 
 
-![](https://github.com/mrpss1234/proba/blob/master/entrades2.png)
+![](https://github.com/mrpss1234/proba/blob/master/images/entrades2.png)
 
 
 
@@ -34,11 +34,11 @@ Al tenir una senyal de clock que fa que variin les senyals de control (Z1,Z0) ta
 
 Per generar el numero de selecció de display, s'utilitzara un flip-flop D, amb el clock de 100 Hz
 . El seu esquema es aquet:
-![](https://github.com/mrpss1234/proba/blob/master/flip.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/images/flip.PNG)
 
 Aquest flip-flop esta dissenyat perque vagi treient com a sortida la sequencia 00-01-10-11 amb la velocitat del clock de 100 Hz.
 Un cop tinguem el numero de selecció (Z1,Z0) de display en binari, s'utilitzaran una serie de portes logiques per activar segons cada estat de la sequencia un display diferent tal i com indica a la seguent imatge:
-![](https://github.com/mrpss1234/proba/blob/master/control.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/images/control.PNG)
 
 Quan el numero equival al 00 (Z1=0,Z0=0), indicara que volem activar la entrada 7S_E del display, per lo tant necessitarem 2 portes NOT per a transformar el 00 a 11 i activar el transistor amb una porta AND.
 
@@ -51,7 +51,7 @@ Quan el numero equival al 00 (Z1=0,Z0=0), indicara que volem activar la entrada 
 
 
 Les conexions a la FPGA queden de la seguent forma:
-![](https://github.com/mrpss1234/proba/blob/master/display.png)
+![](https://github.com/mrpss1234/proba/blob/master/images/display.png)
 
 
 
@@ -65,16 +65,16 @@ La sortida O[3..0] es treu pels pins D8, D9, D10 i D11 de la FPGA i llavors es c
 - D9 --> B1  
 - D10 --> B2  
 - D11 --> B3  
-![](https://github.com/mrpss1234/proba/blob/master/salidas.png)
+![](https://github.com/mrpss1234/proba/blob/master/images/salidas.png)
 
 ## Realització de la pràctica:
 Primer de tot, per evitar tenir que realitzar tantes conexions, treballarem amb un bus de 4 bits que contindra el digit que nosaltres em introduit mitjançant la FPGA. Aquest bus de 4 bits s'obte de la llibreria amb el nom de"Agregador Bus" però es pot dissenyar manualment mitjançant codi Verilog. Aquest agregador Bus esta programat de la seguent forma:
 
-![](https://github.com/mrpss1234/proba/blob/master/Captura1.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/images/Captura1.PNG)
 
 ### Diagrama conexions introducció 2 digits Icestudio:
 
-![](https://github.com/mrpss1234/proba/blob/master/bloc%20entrades234.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/images/bloc%20entrades234.PNG)
 
 
 
@@ -94,7 +94,7 @@ Per tant, quedara aixi:
 | 1 | 0 | 0,0,0,0|
 |1  | 1 | 0,0,0,0 |
 
-![](https://github.com/mrpss1234/proba/blob/master/blog12.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/images/blog12.PNG)
 
 
 
