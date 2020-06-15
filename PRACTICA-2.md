@@ -94,7 +94,7 @@ Per tant, quedara aixi:
 | 1 | 0 | 0,0,0,0|
 |1  | 1 | 0,0,0,0 |
 
-![](https://github.com/mrpss1234/proba/blob/master/images/blog12.PNG)
+![](https://github.com/mrpss1234/proba/blob/master/blog12.PNG)
 
 
 
