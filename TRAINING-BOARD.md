@@ -17,3 +17,24 @@ La placa d’entrenament consta de les següents característiques:
 -  6 LEDs de clors ( 2 vermells, 2 verds i 2 grocs)
 -  20 pins per a I/O 
 -  Pins d’alimentació ( 5V, 3.3V i GND)
+
+## Polsadors DIP Switch de 4 canals:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/DIPSWITCH.png)
+
+## 4 Polsadors Push-button:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/BUTTON.png)
+
+## 4 displays 7-segments:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/DISPLAY.png)
+
+![](https://github.com/mrpss1234/proba/blob/master/images/DISPLAY2.png)
+
+## Display 7-segments independent:
+![](https://github.com/mrpss1234/proba/blob/master/images/7SEG.png)
+
+## 6 LED de colors:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/LEDCOL.png)
