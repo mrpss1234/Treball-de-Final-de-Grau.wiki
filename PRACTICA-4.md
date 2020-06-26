@@ -40,3 +40,11 @@ El valor del codi PIN introduit pel tècnic només es quedarà emmagatzemat al r
 Per controlar que el codi es quedi emmagatzemat quan l’operari esta en el mode 1, controlem la senyal de rellotge del registre amb una porta AND de 3 entrades, assegurant-nos que només funcionarà aquest registre quan el valor de les senyals PukProg i CodeProg siguin “0,1” respectivament i DATAIN generi un 0.
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODEPIN.png)
+
+## Introducció del Puk:
+El Puk que volem introduir és un nombre binari que esta format per 8 bits, per tant necessitarem construir un registre per poder emmagatzemar el seu valor quan el operari estigui en Mode 2
+Per realitzar-ho, construirem el registre mitjançant 8 flip-flops connectats en cascada, on el seu valor D per cada flip-flop serà el corresponent dígit en binari del Puk.
+Volem que el codi Puk nomes quedi enregistrat com ens diu el enunciat quan el valor de PukProg sigui “1” i CodeProg sigui “0”. Per tant, mitjançant lògica binaria connectem aquestes dos entrades (PukProg i CodeProg) mitjançant una porta AND de 3 entrades.
+Quan el operari premi el polsador de DATAIN, la senyal activarà la porta AND i arribarà un 1 a la senyal de rellotge del registre, de manera que el bit assignat a cada flip-flop quedarà enregistrat.
+
+![](https://github.com/mrpss1234/proba/blob/master/images/CODEPUK.png)
