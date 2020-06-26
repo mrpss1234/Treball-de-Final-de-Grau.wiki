@@ -41,7 +41,7 @@ Per controlar que el codi es quedi emmagatzemat quan l’operari esta en el mode
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODEPIN.png)
 
-![](https://github.com/mrpss1234/proba/blob/master/images/CODELOADEDPAN.png)
+![](https://github.com/mrpss1234/proba/blob/master/images/CODELOADEDPAN.PNG)
 
 ## Introducció del Puk:
 El Puk que volem introduir és un nombre binari que esta format per 8 bits, per tant necessitarem construir un registre per poder emmagatzemar el seu valor quan el operari estigui en Mode 2
