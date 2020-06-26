@@ -15,7 +15,7 @@ Fabricada per l'empresa espanyola AlhambraBits, el seu cost (60€), la facilita
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/Alhambra%20II.png)
 
-Característiques tècniques principals
+## Característiques tècniques principals
 
 - Placa de desenvolupament FPGA iCE40HX4K-TQ144 de Lattice Semiconductor.
 -  Compatible amb la cadena d'eines de font oberta [icestorm] i Icestudio 
