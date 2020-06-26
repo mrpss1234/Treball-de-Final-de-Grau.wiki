@@ -38,3 +38,5 @@ Un cop que el tècnic de l’operador de mòbil ha fixat mitjançant les senyals
 Per poder emmagatzemar el codi PIN s’utilitza un registre format per 4 biestables de tipus D connectats en cascada.
 El valor del codi PIN introduit pel tècnic només es quedarà emmagatzemat al registre quan el valor de DATAIN serà de 0. Això provocarà que el codi PUK es quedi gravat al sistema.
 Per controlar que el codi es quedi emmagatzemat quan l’operari esta en el mode 1, controlem la senyal de rellotge del registre amb una porta AND de 3 entrades, assegurant-nos que només funcionarà aquest registre quan el valor de les senyals PukProg i CodeProg siguin “0,1” respectivament i DATAIN generi un 0.
+
+![](https://github.com/mrpss1234/proba/blob/master/images/CODEPIN.PNG)
