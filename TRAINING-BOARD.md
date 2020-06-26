@@ -38,3 +38,7 @@ La placa d’entrenament consta de les següents característiques:
 ## 6 LED de colors:
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/LEDCOL.png)
+
+## PCB
+
+![](https://github.com/mrpss1234/proba/blob/master/images/PCB.png)
