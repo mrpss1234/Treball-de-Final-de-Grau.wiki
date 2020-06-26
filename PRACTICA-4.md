@@ -41,6 +41,8 @@ Per controlar que el codi es quedi emmagatzemat quan l’operari esta en el mode
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODEPIN.png)
 
+
+
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODELOADEDPAN.PNG)
 
 ## Introducció del Puk:
