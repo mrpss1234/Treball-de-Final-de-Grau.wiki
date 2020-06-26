@@ -41,6 +41,8 @@ Per controlar que el codi es quedi emmagatzemat quan l’operari esta en el mode
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODEPIN.png)
 
+![](https://github.com/mrpss1234/proba/blob/master/images/CODELOADEDPAN.png)
+
 ## Introducció del Puk:
 El Puk que volem introduir és un nombre binari que esta format per 8 bits, per tant necessitarem construir un registre per poder emmagatzemar el seu valor quan el operari estigui en Mode 2
 Per realitzar-ho, construirem el registre mitjançant 8 flip-flops connectats en cascada, on el seu valor D per cada flip-flop serà el corresponent dígit en binari del Puk.
@@ -48,6 +50,8 @@ Volem que el codi Puk nomes quedi enregistrat com ens diu el enunciat quan el va
 Quan el operari premi el polsador de DATAIN, la senyal activarà la porta AND i arribarà un 1 a la senyal de rellotge del registre, de manera que el bit assignat a cada flip-flop quedarà enregistrat.
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODEPUK.png)
+
+![](https://github.com/mrpss1234/proba/blob/master/images/PUKLOADEDPAN.png)
 
 ## Validació del PIN:
 Un cop el operari ha establert el codi Puk, es el moment de validar el codi PIN. Per poder-lo validar, el operari ha ficar el dispositiu en Mode 0, mitjançant la introducció de les senyals CodeProg i PukProg amb un valor de “0” binari les dues.
@@ -60,9 +64,13 @@ Si la validació del PIN s’ha realitzat correctament, CodeOK valdra un 1 i s�
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/PINVALID.png)
 
+![](https://github.com/mrpss1234/proba/blob/master/images/CODEVALIDPAN.png)
+
 ### Validació del Codi PIN:
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/VALIDPINLOGIC.png)
+
+![](https://github.com/mrpss1234/proba/blob/master/images/CODEOKPAN.png)
 
 ## Validacio del Puk:
 De la mateixa forma que la validació del PIN, l’operari ha de validar el PUK.
@@ -73,10 +81,14 @@ Al apretar-lo, la senyal del rellotge pertanyent al registre encarregat de emmag
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/VALIDPUK.png)
 
+![](https://github.com/mrpss1234/proba/blob/master/images/PUKVALIDPAN.png)
+
 Un cop ha quedat registrat el codi Puk a comparar, mitjançant un conjunt de portes logiques es compara cada bit del codi Puk a validar amb el original i s’obte com a sortida la senyal PukOk, que s’activara quan el codi a validar sigui correcte.
 
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/VALIDPUKLOGIC.png)
+
+![](https://github.com/mrpss1234/proba/blob/master/images/PUKOKPAN.png)
 
 ## Connexions al IceStudio-LEDS:
  Connexions a la placa de training FPGA-UdL
