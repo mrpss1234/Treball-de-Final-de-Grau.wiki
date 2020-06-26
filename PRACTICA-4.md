@@ -48,3 +48,78 @@ Volem que el codi Puk nomes quedi enregistrat com ens diu el enunciat quan el va
 Quan el operari premi el polsador de DATAIN, la senyal activarà la porta AND i arribarà un 1 a la senyal de rellotge del registre, de manera que el bit assignat a cada flip-flop quedarà enregistrat.
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/CODEPUK.png)
+
+## Validació del PIN:
+Un cop el operari ha establert el codi Puk, es el moment de validar el codi PIN. Per poder-lo validar, el operari ha ficar el dispositiu en Mode 0, mitjançant la introducció de les senyals CodeProg i PukProg amb un valor de “0” binari les dues.
+Un cop el dispositiu ja esta en Mode 0, l’operari ha d’introduir el codi PIN ha validar. Aquest codi PIN s’enmagatzemara de la mateixa forma que les dos vegades anteriors. Mitjançant un registre format per 4 biestables de tipus D colocats en cascada amb una senyal de rellotge que només s’activi quan les senyals de control CodeProg i PukProg i DataIn valguin 0.
+Una vegada el operari ha carregat el codi PIN ha validar, mitjançant un conjunt de portes logiques tal i com es mostra es procedeix a la comprovació de que es el mateix nombre.
+A la sortida del circuit de portes logiques hi haura la senyal CodeOK, que serà de valor alt quan el codi introduit per el operari sigui vàlid.
+Si la validació del PIN s’ha realitzat correctament, CodeOK valdra un 1 i s’encendra el LED.
+
+### Introducció Codi PIN  a validar:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/PINVALID.png)
+
+### Validació del Codi PIN:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/VALIDPINLOGIC.png)
+
+## Validacio del Puk:
+De la mateixa forma que la validació del PIN, l’operari ha de validar el PUK.
+Per poderlo validar, les senyals de control han de ser CodeProg=0 i PukProg=0.
+Un cop l’operari te marcat el codi Puk per validar, apreta el boto de DATAIN.
+Al apretar-lo, la senyal del rellotge pertanyent al registre encarregat de emmagatzemar el Puk a validar s’activa i queda el Puk gravat dins del registre, format per 8 flip-flops tipus D en cascada.
+
+
+![](https://github.com/mrpss1234/proba/blob/master/images/VALIDPUK.png)
+
+Un cop ha quedat registrat el codi Puk a comparar, mitjançant un conjunt de portes logiques es compara cada bit del codi Puk a validar amb el original i s’obte com a sortida la senyal PukOk, que s’activara quan el codi a validar sigui correcte.
+
+
+![](https://github.com/mrpss1234/proba/blob/master/images/VALIDPUKLOGIC.png)
+
+## Connexions al IceStudio-LEDS:
+ Connexions a la placa de training FPGA-UdL
+Sortides PUKLoaded [7..0] i CodeLoaded [3..0]
+
+- PUK7Loaded --> LED7           
+- PUK6Loaded --> LED6                     
+- PUK5Loaded --> LED5               
+- PUK4Loaded --> LED4             
+- PUK3Loaded --> LED3                  
+- PUK2Loaded --> LED2                  
+- PUK1Loaded --> LED1   
+- PUK0Loaded --> LED0       
+
+- Code3Loaded D11 --> RED_A    
+- Code2Loaded D12 --> YELLOW_A  
+- Code1Loaded D13 --> GREEN_A  
+- Code0Loaded DD0 (A0) --> RED_B  
+
+
+- CodeOK DD1 (A1) --> GREEN_B      
+- PukOK  DD2 (A2) --> YELLOW_B
+
+![](https://github.com/mrpss1234/proba/blob/master/images/LEDIN.png)
+
+## Conexions IceStudio-Entrades:
+Connexions a la placa de training FPGA-UdL
+
+Entrades PUK [7..0] i Code [3..0]
+
+- PUK7/Code3  D0 <-- 1A        
+- PUK6/Code2  D1 <-- 2A      
+- PUK5/Code1  D2 <-- 3A      
+- PUK4/Code0  D3 <-- 4A      
+
+- PUK3  D4 <-- 1B          
+- PUK2  D5 <-- 2B           
+- PUK1  D6 <-- 3B          
+- PUK0  D7 <-- 4B    
+
+- DATAIN    D8 <-- PUSH_D  (cal prémer per fer un flanc de pujada amb DATAIN)  
+- CODEPROG  D9 <-- PUSH_C   (quan es prem es genera un 0)   
+- PUKPROG   D10 <-- PUSH_B   (quan es prem es genera un 0)   
+
+
+![](https://github.com/mrpss1234/proba/blob/master/images/IN.png)
