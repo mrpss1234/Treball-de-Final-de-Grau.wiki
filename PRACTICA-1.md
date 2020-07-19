@@ -101,7 +101,7 @@ La part vermella pertany al diagrama de generació de les variables de control Z
 | 1 | 0 | 0,0,0,0|
 |1  | 1 | 0,0,0,0 |
 
-![](https://github.com/mrpss1234/proba/blob/master/FOTO.png)
+![](https://github.com/mrpss1234/proba/blob/master/images/FOTO.png)
 
 
 
