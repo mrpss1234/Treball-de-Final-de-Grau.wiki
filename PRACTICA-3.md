@@ -103,4 +103,4 @@ D12 --> YELLOW_A
 
 # Funcionament Pràctica 3:
 
-[![Watch the video](https://github.com/mrpss1234/proba/blob/master/images/Practica3.jpeg)](https://youtu.be/WUlGMU7qKWE)
+[![Watch the video](https://github.com/mrpss1234/proba/blob/master/images/Practica3-E.jpeg)](https://youtu.be/WUlGMU7qKWE)
