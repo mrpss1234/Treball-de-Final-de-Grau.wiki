@@ -142,4 +142,4 @@ Entrades PUK [7..0] i Code [3..0]
 
 # Funcionament Pràctica 4:
 
-![](https://github.com/mrpss1234/proba/blob/master/images/Practica4.jpeg)
+![](https://github.com/mrpss1234/proba/blob/master/images/Practica4.PNG)
