@@ -126,3 +126,8 @@ Com es pot observar a la imatge, cada numero fa que diferents segments del displ
 I el esquema de conexions que s'hauria de fer quedaria:
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/figura%204-min.PNG)
+
+
+
+
+![](https://github.com/mrpss1234/proba/blob/master/images/Practica1.jpeg)
