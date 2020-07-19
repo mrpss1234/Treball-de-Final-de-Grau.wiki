@@ -96,3 +96,13 @@ D12 --> YELLOW_A
 ## Realització Karnaugh:
 
 ![](https://github.com/mrpss1234/proba/blob/master/images/sortides-flip.PNG)
+
+
+
+
+
+# Funcionament Pràctica 3:
+
+![](https://github.com/mrpss1234/proba/blob/master/images/Practica3-E.jpeg)
+
+![](https://github.com/mrpss1234/proba/blob/master/images/Practica3-U.jpeg)
