@@ -1,5 +1,7 @@
 ## Placa d’Entrenament:
 
+![](https://github.com/mrpss1234/proba/blob/master/images/Captura10.PNG)
+
 Encara que la Icezum Alhambra II disposa de 8 LEDS i 2 “push-button”, això no es suficient per a poder dur a terme els tipus de pràctiques que es duen a terme a la Escola Politècnica, on la majoria de vegades es necessari com a mínim un display per poder visualitzar dades i també els dos polsadors “push-button” son insuficients ja que es necessiten més de 2 entrades de 1s i 0s.
 Es veritat que es podria haver utilitzat algun dels shields de baix cost que hi ha al mercat (aprofitant la compatibilitat existent entre la Icezum Alhambra II i Arduino Uno), com per exemple els shields multi funció, però la utilització d’aquests shields limita molt la utilització dels pins I/O, ja que les connexions que s’hauran de fer venen definides per el disseny del hardware .
 A demes, un dels objectius perseguits al treball es que els alumnes disposin d’un repositori al github on puguin trobar tota la informació relacionada amb la placa d’entrenament (gerber files, BOM, schematic, etc) de manera que qualsevol alumne tinguin la possibilitat de fabricar-se la seva pròpia placa d’entrenament mitjançant la fabricació de la PCB per proveïdors externs de molt baix cost.
