@@ -103,6 +103,9 @@ Per tant, quedara aixi:
 ![](https://github.com/mrpss1234/proba/blob/master/images/Practica2.jpeg)
 
 
+[![Watch the video](https://github.com/mrpss1234/proba/blob/master/images/Practica2.jpeg)](https://youtu.be/HEWVnYmBQAo)
+
+
 
 
 
