@@ -128,10 +128,6 @@ I el esquema de conexions que s'hauria de fer quedaria:
 ![](https://github.com/mrpss1234/proba/blob/master/images/figura%204-min.PNG)
 
 
-# Funcionament Pràctica 1:
-
-![](https://github.com/mrpss1234/proba/blob/master/images/Practica1.jpeg)
-
-
+# Video Funcionament Pràctica 1:
 
 [![Watch the video](https://github.com/mrpss1234/proba/blob/master/images/Practica1.jpeg)](https://youtu.be/jWE3LcSIZns)
