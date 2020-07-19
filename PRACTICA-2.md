@@ -98,10 +98,7 @@ Per tant, quedara aixi:
 
 
 
-# Funcionament Pràctica 2:
-
-![](https://github.com/mrpss1234/proba/blob/master/images/Practica2.jpeg)
-
+# Video Funcionament Pràctica 2:
 
 [![Watch the video](https://github.com/mrpss1234/proba/blob/master/images/Practica2.jpeg)](https://youtu.be/HEWVnYmBQAo)
 
