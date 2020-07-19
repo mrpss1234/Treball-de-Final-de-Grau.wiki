@@ -1,4 +1,8 @@
 ## ALHAMBRA II
+
+![](https://github.com/mrpss1234/proba/blob/master/images/descarga1.jpg)
+
+
 El nucli de la training board de la UdL és la placa d'entrenament Icezum Alhambra II. 
 
 És una placa electrònica Open FPGA compatible amb Arduino/zoom. Basada en el paradigma de maquinari lliure, la Icezum Alhambra va ser dissenyada utilitzant eines de codi obert i tecnologies lliures. (FreeCad, KiCad, InkScape i LibreOffice) i és compatible amb la toolchain del projecte Icestorm de Clifford Wolf.
