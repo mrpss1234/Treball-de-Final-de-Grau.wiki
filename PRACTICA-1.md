@@ -104,30 +104,6 @@ La part vermella pertany al diagrama de generació de les variables de control Z
 ![](https://github.com/mrpss1234/proba/blob/master/images/FOTO.png)
 
 
-
-
-
-
-
-
-
-
-
-
-
-## Descodificador 7-SEGMENT:
-Per a poder mostrar el nostre dígit amb binari per un display necessitem abans un descodificador de 7 segments per a que ens transformi el nostre nombre de 4 bits amb un de 7 per a poder-lo connectar al display. Per a entendre el funcionament del descodificador 7-seg primer de tot em de fer la taula de la veritat amb el nombre que volem que es mostri i les sortides del descodificador que s'han de activar per a que aquestes formin el numero al display. La taula de la veritat queda tal que aixi: 
-
-![](https://github.com/mrpss1234/proba/blob/master/images/figura%202-min.png)
-
-Com es pot observar a la imatge, cada numero fa que diferents segments del display s'activin, de forma que necessitarem realitzar 7 mapes de Karnaugh per als diferents segments del display que s'han de activar. Els mapes de Karnaugh queden de forma:
-![](https://github.com/mrpss1234/proba/blob/master/images/figura%203-min.png)
-
-I el esquema de conexions que s'hauria de fer quedaria:
-
-![](https://github.com/mrpss1234/proba/blob/master/images/figura%204-min.PNG)
-
-
 # Video Funcionament Pràctica 1:
 
 [![Watch the video](https://github.com/mrpss1234/proba/blob/master/images/Practica1.jpeg)](https://youtu.be/jWE3LcSIZns)
